@@ -1,0 +1,6 @@
+{
+  "name": "Linux Master Course",
+  "description": "Interactive animated Linux Fundamentals learning platform and simulated terminal lab based on the Linux Master Course by Prakash S.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
